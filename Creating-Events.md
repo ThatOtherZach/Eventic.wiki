@@ -1,0 +1,1 @@
+Click the big "Create Event" button on the home page.
