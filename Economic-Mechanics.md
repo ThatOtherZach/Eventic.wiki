@@ -12,6 +12,7 @@ The app uses a basic internal accounting ledger to track ticket balances in the 
 * **Negative Rating** - If you rate an event with a thumbs down, this will debit you one ticket. You can switch your vote for free, the debit only occurs once.
 
 ### Things That Give Tickets
+* **Signing Up** - Get 10 tickets for free as a new user.
 * **Buy a Pack** - On the Account page, you can buy packs of tickets from Mini to Wumbo. Dynamically priced, see Reputation.
 * **Positive Ratings** - If you rate an event positively, you'll be credited a ticket for doing so. Nice.
 * **Daily Claims** - Well, kind of daily. Every 12 hours you can claim two tickets for free on your Account page.
@@ -23,7 +24,7 @@ The app uses a basic internal accounting ledger to track ticket balances in the 
 * You can use the site to **host small events** with the daily claimed tickets for free.
 * You can validate or **get validation from others** for free.
 
-The key thing to remember here is that Tickets are ultimately used for actions on the platform which help economically reward and punish event creators as well as control spam and bad actors from creating too many events. Or at least that was the idea.
+The key thing to remember here is that Tickets are ultimately used for actions on the platform which help economically reward and punish event creators as well as control spam and bad actors from creating too many events. Or at least that was the idea. They are not redeemable for cash and have no value off the Eventic platform. If anyone tells me to use a token or some other crypto I'm going to ask you to leave.
 
 ## Reputation
 The ratings system will calculate a reputation score and badge for the event creator. This will not stop them from creating events, rather make it slightly more expensive to do so. 
