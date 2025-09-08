@@ -16,5 +16,5 @@ Your device must have GPS location turned on. It is set to a 300 meter radius, G
 ## Treasure Hunt
 One of the more fun modes... Now you can hide tickets in real life using a unique code "ColorNoun" and a nice URL is generated for you to use as QR code or something. When a user enters that code on their Account page they will get instant validation and the ticket will be added to their account. If you've ever done geocaching, its kind of like that.
 
-# Conclusion
+# Gettin' Jiggy With It
 You could just run a normie event or you could have some fun with it! Geofence an area for the meetup, create some treasures to hunt for, use peer-to-peer validation to let anyone who shows up validate each other before the event starts. Add voting and have a contest on who wore the weirdest hat to the event! Globally sync the event in the settings and let people join in another location! Use the Contact Details field to reveal something secret to the event attendees. It's all there, for free, it just costs a few tickets to get it going.
