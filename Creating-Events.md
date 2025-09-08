@@ -1,4 +1,4 @@
-# Crating Events on Eventic.Quest
+# Crating Events on Eventic
 Click the big "Create Event" button on the home page. If you're not logged in, it will tell you to log in with a magic email link.
 
 ## Sign Up, Log In
