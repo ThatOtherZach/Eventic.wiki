@@ -26,7 +26,7 @@ The app uses a basic internal accounting ledger to track ticket balances in the 
 
 The key thing to remember here is that Tickets are ultimately used for actions on the platform which help economically reward and punish event creators as well as control spam and bad actors from creating too many events. Or at least that was the idea.
 
-They are **not redeemable for cash** and have no value outside of the Eventic platform. If anyone tells me to use a token or some other crypto I'm going to ask you to leave.
+Tickets, as counted in the users balance on the Account page are **not redeemable for cash** and have no value outside of the Eventic platform. If anyone tells me to use a token or some other crypto I'm going to ask you to leave.
 
 ## Reputation
 The ratings system will calculate a reputation score and badge for the event creator. This will not stop them from creating events, rather make it slightly more expensive to do so. 
