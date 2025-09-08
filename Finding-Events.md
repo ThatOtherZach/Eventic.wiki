@@ -15,16 +15,16 @@ This system keeps the server light and free of a search bar. If anyone tells me 
 
 ## Event Types
 These badges are present on each of the event details page and when clicked will take you to the list page for those events.
-* Mission (`/type/mission`) - Currently Eventic admin only.
-* Surge Pricing (`/type/surge`) - Event creator has turned on surge pricing.
-* Golden Tickets (`/type/golden`) - Tickets glow golden.
-* Special Effects (`/type/effects`) - Other special effects apply.
-* Custom Stickers (`/type/stickers`) - A custom image or GIF can appear on your ticket.
-* P2P Validation (`/type/p2p`) - Anyone can validate anyone else's ticket, must have a ticket and be logged in.
-* Collectable (`/type/collectable`) - Event creator has turned on the ability to mint a digital collectable.
-* Location Lock (`/type/geofenced`) - Tickets can only be validated in a certain area set by GPS coordinates and verified on validation.
-* Treasure Hunt (`/type/hunt`) - Tickets can be found in the real world and collected with a unique code.
-* Voting Enabled (`/type/voting`) - Tickets can be used as ballots, most votes wins.
-* Multi-day (`/type/multiday`) - Events that span more than 24 hours.
+* **Mission** (`/type/mission`) - Currently Eventic admin only.
+* **Surge Pricing** (`/type/surge`) - Event creator has turned on surge pricing.
+* **Golden Tickets** (`/type/golden`) - Tickets glow golden.
+* **Special Effects** (`/type/effects`) - Other special effects apply.
+* **Custom Stickers** (`/type/stickers`) - A custom image or GIF can appear on your ticket.
+* **P2P Validation** (`/type/p2p`) - Anyone can validate anyone else's ticket, must have a ticket and be logged in.
+* **Collectable** (`/type/collectable`) - Event creator has turned on the ability to mint a digital collectable.
+* **Location Lock** (`/type/geofenced`) - Tickets can only be validated in a certain area set by GPS coordinates and verified on validation.
+* **Treasure Hunt** (`/type/hunt`) - Tickets can be found in the real world and collected with a unique code.
+* **Voting Enabled** (`/type/voting`) - Tickets can be used as ballots, most votes wins.
+* **Multi-day** (`/type/multiday`) - Events that span more than 24 hours.
 
 
