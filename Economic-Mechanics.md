@@ -24,7 +24,9 @@ The app uses a basic internal accounting ledger to track ticket balances in the 
 * You can use the site to **host small events** with the daily claimed tickets for free.
 * You can validate or **get validation from others** for free.
 
-The key thing to remember here is that Tickets are ultimately used for actions on the platform which help economically reward and punish event creators as well as control spam and bad actors from creating too many events. Or at least that was the idea. They are not redeemable for cash and have no value off the Eventic platform. If anyone tells me to use a token or some other crypto I'm going to ask you to leave.
+The key thing to remember here is that Tickets are ultimately used for actions on the platform which help economically reward and punish event creators as well as control spam and bad actors from creating too many events. Or at least that was the idea.
+
+They are **not redeemable for cash** and have no value outside of the Eventic platform. If anyone tells me to use a token or some other crypto I'm going to ask you to leave.
 
 ## Reputation
 The ratings system will calculate a reputation score and badge for the event creator. This will not stop them from creating events, rather make it slightly more expensive to do so. 
