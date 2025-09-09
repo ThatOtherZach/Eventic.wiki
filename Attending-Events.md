@@ -24,26 +24,26 @@ Depending on how the event is setup this could happen in a few ways.
 3. Treasure Hunt tickets automatically validate when found.
 4. Not Quite Validation, But Verification
 
-###1. "Vanilla" Validation
+### 1. "Vanilla" Validation
 You as a ticket holder/attendee will need to be validated by the event creator. If the event creator has added other users to validate tickets, they can also do so. Open your ticket page and click the "Validate Ticket" button. This will then show you four numbers every ten seconds, for three minutes. Simply read out the code to validate. 
 
-###2. Peer-to-Peer Validation
+### 2. Peer-to-Peer Validation
 You as a ticket holder/attendee will need to be validated by... literally anyone with a ticket! Both attendees must be signed in, and one must be on the "Validate" page. The process from this point is effectively the same. Click "Validate Ticket", read out the digits, the other person can then enter those in and validate the ticket. 
 
 **Note:** If Geofencing is enabled, the ticket holder and the validator attendee will need to be within 300 meters of the location. Both users will need to be logged in and both will be promoted to provide their location so the GPS requirement can be validated. This data is not saved by Eventic. 
 
-###3. Treasure Hunts
+### 3. Treasure Hunts
 If the ticket is part of a treasure hunt event, things are a little different. In this case, you will have found the secret code for the event, currently its formatted as "ColourNoun". If you enter that code into the Secret Code section on your account page, they ticket will be automatically validated and placed in your account. You will be required to send your GPS coordinates to confirm the validation.
 
 **Note: **It is probably ideal to combine a treasure hunt event with another event. These can get a little messy and should generally be considered a one off bonus rather than "the main event." 
 
-###4. Not Quite Validation, But Verification
+### 4. Not Quite Validation, But Verification
 Anyone can use the "Validate" page without an account. When this happens the system checks if the ticket exists in the database and then responds as you would expect. It does not validate the ticket, just verifies it. You can use this as proof of purchase or something, idk.
 
-##Special Effects
+## Special Effects
 When you validate your ticket some weird fun stuff can happen depending on if the event creator has enabled it. Tickets can be golden, glow in other monthly colors, include image or GIF stickers, you can also use them to vote on occasion. These settings will vary by event and creator, but they will only appear when the ticket is validated.
 
-##Show's Over
+## Show's Over
 When an event ends the ticket will remain on your Account page until the event is deleted. Deletion occurs 69 days after the end of the event as per the data retention policy. If you want to save your ticket, you can do so by minting a digital collectable or NFT. This feature is off by default, the event organizer must enable it. The attendee can then choose to mint the NFT or not, they have 69 days to decide. Once the ticket is deleted there is no recovery or record of event - minus some archival data which is also deleted in one year. 
 
 
