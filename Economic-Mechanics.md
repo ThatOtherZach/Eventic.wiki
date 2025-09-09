@@ -29,10 +29,12 @@ The key thing to remember here is that Tickets are ultimately used for actions o
 Tickets, as counted in the users balance on the Account page are **not redeemable for cash** and have no value outside of the Eventic platform. If anyone tells me to use a token or some other crypto I'm going to ask you to leave.
 
 ## Reputation
-The ratings system will calculate a reputation score and badge for the event creator. This will not stop them from creating events, rather make it slightly more expensive to do so. 
+The ratings system will calculate a reputation score and badge for the event creator. This will not stop them from creating events, rather make it slightly more expensive to do so. The general idea is that if an event was good for attendees, they should positively rate the creator. More positive ratings means the creator gets up to a 30% discount on tickets when they buy a pack. 
 
-The general idea is that if an event was good for attendees, they should positively rate the creator. More positive ratings means the creator gets up to a 30% discount on tickets when they buy a pack. 
+But there's a trick. I know reputations shouldn't be set in stone, people can and often do change, especially if its economic for them to do so. Reputation ratings are tied to events and when the event is ultimately deleted in 69 days, the ratings will be deleted as well, resetting the creators rank. This way good hosts are rewarded for their actions, bad hosts are punished with a lower discount and the crowd ultimately drives ticket demand as well which keeps the whole system (ideally) somewhere in the middle, rewarding both parties at the same time. Nice.
 
-But there's a trick. I know reputations shouldn't be set in stone, people can and often do change, especially if its economic for them to do so. Reputation ratings are tied to events and when the event is ultimately deleted in 69 days, the ratings will be deleted as well, resetting the creators rank. 
+### Ticket Pack Discounts
+Discounts are determined by the amount of tickets purchased, if you have a good reputation you'll get a discount on ticket packs. Ticket demand does factor into these prices. The aim with this kind of design is to encourage events on low demand days and discourage too many events on high demand days. You can see some stats on the `/sys/nerd` page.
 
-This way good hosts are rewarded for their actions, bad hosts are punished with a lower discount and the crowd ultimately drives ticket demand as well which keeps the whole system (ideally) somewhere in the middle, rewarding both parties at the same time. Nice.
+## Ticket Demand Mechanic
+There is a form of "gentle inflation" present in the ticket economy. In short, ticket packs will vary in price depending on ticket demand on the app. There is a minimum and a maximum price per ticket so inflation is capped to a certain degree between ~$0.23 and ~$0.32. Validated tickets are removed from circulation where as unvalidated tickets are returned to the event creator when the event is deleted. This and the boost feature provide some downward pressure on ticket demand as they are used to create and boost events. Other actions like "charging" a ticket for better special effect odds, or giving a negative rating also consumes tickets, just not the the same extent. 
