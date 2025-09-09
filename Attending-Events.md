@@ -24,20 +24,20 @@ Depending on how the event is setup this could happen in a few ways.
 3. Treasure Hunt tickets automatically validate when found.
 4. Not Quite Validation, But Verification
 
-### 1. "Vanilla" Validation
+### "Vanilla" Validation
 You as a ticket holder/attendee will need to be validated by the event creator. If the event creator has added other users to validate tickets, they can also do so. Open your ticket page and click the "Validate Ticket" button. This will then show you four numbers every ten seconds, for three minutes. Simply read out the code to validate. 
 
-### 2. Peer-to-Peer Validation
+### Peer-to-Peer Validation
 You as a ticket holder/attendee will need to be validated by... literally anyone with a ticket! Both attendees must be signed in, and one must be on the "Validate" page. The process from this point is effectively the same. Click "Validate Ticket", read out the digits, the other person can then enter those in and validate the ticket. 
 
 **Note:** If Geofencing is enabled, the ticket holder and the validator attendee will need to be within 300 meters of the location. Both users will need to be logged in and both will be promoted to provide their location so the GPS requirement can be validated. This data is not saved by Eventic. 
 
-### 3. Treasure Hunts
+### Treasure Hunts
 If the ticket is part of a treasure hunt event, things are a little different. In this case, you will have found the secret code for the event, currently its formatted as "ColourNoun". If you enter that code into the Secret Code section on your account page, they ticket will be automatically validated and placed in your account. You will be required to send your GPS coordinates to confirm the validation.
 
-**Note: **It is probably ideal to combine a treasure hunt event with another event. These can get a little messy and should generally be considered a one off bonus rather than "the main event." 
+**Note:** It is probably ideal to combine a treasure hunt event with another event. These can get a little messy and should generally be considered a one off bonus rather than "the main event." 
 
-### 4. Not Quite Validation, But Verification
+### Verification
 Anyone can use the "Validate" page without an account. When this happens the system checks if the ticket exists in the database and then responds as you would expect. It does not validate the ticket, just verifies it. You can use this as proof of purchase or something, idk.
 
 ## Special Effects
