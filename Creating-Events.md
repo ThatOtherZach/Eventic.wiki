@@ -35,10 +35,10 @@ Fun stuff to add on to your tickets if you like.
 * **Ticket Type** - Allow a ticket holder to re-enter the event using the same ticket. Read-Only after creation.
 * **Private Event** - This makes your event private and only accessible via a URL. Private events lose some functionality like boosts. Once enabled, it cannot be disabled.
 * **Limit Ticket Sales** - Prevent scalpers and enforce a one ticket to one account policy.
-* **P2P Validation** - The fun chaos element. Allow any ticket holder to validate another ticket holder. Once enabled it cannot be turned off, turning it on exposes the voting feature.
-* **Voting** - Allow ticket holders to vote for each other! Once validated, they can then use their unique codes to vote for another attendee. Winner gets a golden ticket special effect. Once enabled it cannot be turned off. Low key remains untested this time.
-* **Geofence** - If you selected a point on the map this feature will appear. This will enforce a geo-location requirement for validation, which means you and your ticket holders will need to be within 300 meters of the map pin. When enabled, it cannot be turned off.
-* **Treasure Hunt** - More fun stuff! This will allow you to give out or hide a secret code "ColorNoun" which will instantly validate the ticket and add it to a users account. Kind of like geocaching, and also low key untested. 
+* [**P2P Validation**](https://github.com/ThatOtherZach/Eventic/wiki/Wet-&-Wild-Combinations#peer-to-peer-validation-mode) - The fun chaos element. Allow any ticket holder to validate another ticket holder. Once enabled it cannot be turned off, turning it on exposes the voting feature.
+* [**Voting**](https://github.com/ThatOtherZach/Eventic/wiki/Wet-&-Wild-Combinations#voting-mode) - Allow ticket holders to vote for each other! Once validated, they can then use their unique codes to vote for another attendee. Winner gets a golden ticket special effect. Once enabled it cannot be turned off. Low key remains untested this time.
+* [**Geofence**](https://github.com/ThatOtherZach/Eventic/wiki/Wet-&-Wild-Combinations#geofence) - If you selected a point on the map this feature will appear. This will enforce a geo-location requirement for validation, which means you and your ticket holders will need to be within 300 meters of the map pin. When enabled, it cannot be turned off.
+* [**Treasure Hunt**](https://github.com/ThatOtherZach/Eventic/wiki/Wet-&-Wild-Combinations#treasure-hunt) - More fun stuff! This will allow you to give out or hide a secret code "ColorNoun" which will instantly validate the ticket and add it to a users account. Kind of like geocaching, and also low key untested. 
 
 ## Ticket Preview
 This is how your ticket will look... Neat!
