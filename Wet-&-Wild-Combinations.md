@@ -16,7 +16,7 @@ Your device must have GPS location turned on. It is set to a 300 meter radius, G
 ## Treasure Hunt
 One of the more fun modes... Now you can hide tickets in real life using a unique code "ColorNoun" and a nice URL is generated for you to use as QR code or something. When a user enters that code on their Account page they will get instant validation and the ticket will be added to their account. If you've ever done geocaching, its kind of like that.
 
-This requires some pre-planning for event creators. When you create the event you'll get a unique URL generated for you on the event page. Something like `eventic.quest/hunt/BlueTiger`. In this example "BlueTiger" is your hunt code, it can also be used as a secret code. You can use that URL as a link, QR Code, NFC tag - anything at all! 
+This requires some pre-planning for event creators. When you create the event you'll get a unique URL generated for you on the event page. Something like `eventic.quest/hunt/BlueTiger`, this example "BlueTiger" is unique to your event. You can use that URL as a link, QR Code, NFC tag - anything at all! 
 
 When that link is accessed, you'll need to log in; if the user hasn't they will be prompted to login/sign up. Once the login process is completed/verified, the use will get a ticket for the event already validated in their account. It is recommended to do Treasure Hunts a separate events due to the instant validation; but if you want some wild chaos - have fun. 
 
