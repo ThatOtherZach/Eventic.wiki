@@ -32,7 +32,7 @@ Note: You'll notice there is a ticket charge for this feature, this is a one tim
 ## Additional Options
 Fun stuff to add on to your tickets if you like.
 * **Early Validation** - Allow a ticket holder to validate their ticket X time before the event. Read-Only after creation.
-* **Ticket Type ** - Allow a ticket holder to re-enter the event using the same ticket. Read-Only after creation.
+* **Ticket Type** - Allow a ticket holder to re-enter the event using the same ticket. Read-Only after creation.
 * **Private Event** - This makes your event private and only accessible via a URL. Private events lose some functionality like boosts. Once enabled, it cannot be disabled.
 * **Limit Ticket Sales** - Prevent scalpers and enforce a one ticket to one account policy.
 * **P2P Validation** - The fun chaos element. Allow any ticket holder to validate another ticket holder. Once enabled it cannot be turned off, turning it on exposes the voting feature.
